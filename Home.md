@@ -16,14 +16,15 @@ What needs to be rebuilt or built from scratch is some of the logic for injectin
 - [x] Apply basic global styles
 - [x] Apply basic mobile styles
 - [x] Begin work on desktop styles
+- [x] Refactor Portfolio & Waitlists
 
 ## Coming up next
 
-- [ ] Adjust image sizings for portfolio page.
+- [ ] Apply new styles to Portfolio page & remove specific scss from global styles.
+- [ ] Adjust header image for tablet views
 - [ ] Implement 'night-mode' features
 - [ ] Polish & finalize mobile styles
 - [ ] Polish & finalize desktop styles
-- [ ] Possibly move waitlist & portfolio logic into waitlist component, populate tables with React instead :thinking:.
 - [ ] Bug Squashing :beetle:
 - [ ] Launch
 
