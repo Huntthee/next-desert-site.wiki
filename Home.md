@@ -20,12 +20,14 @@ What needs to be rebuilt or built from scratch is some of the logic for injectin
 
 ## Coming up next
 
+- [ ] Ensure images have alt information
 - [ ] Apply new styles to Portfolio page & remove specific scss from global styles.
 - [ ] Adjust header image for tablet views
 - [ ] Implement 'night-mode' features
 - [ ] Polish & finalize mobile styles
 - [ ] Polish & finalize desktop styles
 - [ ] Bug Squashing :beetle:
+- [ ] Build
 - [ ] Launch
 
 
