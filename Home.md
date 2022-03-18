@@ -17,12 +17,15 @@ What needs to be rebuilt or built from scratch is some of the logic for injectin
 - [x] Apply basic mobile styles
 - [x] Begin work on desktop styles
 - [x] Refactor Portfolio & Waitlists
+- [x] Ensure images have alt information
+- [x] Apply new styles to Portfolio page & remove specific scss from global styles.
+- [x] Adjust header image for tablet views
+
 
 ## Coming up next
 
-- [ ] Ensure images have alt information
-- [ ] Apply new styles to Portfolio page & remove specific scss from global styles.
-- [ ] Adjust header image for tablet views
+- [ ] Attach Google Analytics
+- [ ] Attach TheDesertWhale.com domain name
 - [ ] Implement 'night-mode' features
 - [ ] Polish & finalize mobile styles
 - [ ] Polish & finalize desktop styles
